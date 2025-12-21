@@ -6,6 +6,11 @@ License:	GPLv2+
 Group:		Sound
 Url:		https://www.sarine.nl/
 Source0:	http://download.sarine.nl/Programs/gmpc/%{version}/%{name}-%{version}.tar.gz
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	libmpd-devel >= 0.15.98
 BuildRequires:	pkgconfig(libxml-2.0)
 BuildRequires:	pkgconfig(libglade-2.0)
